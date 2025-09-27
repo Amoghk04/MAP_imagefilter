@@ -8,7 +8,6 @@ from scipy.ndimage import gaussian_filter
 from PIL import Image
 from multiprocessing import Pool, cpu_count
 from functools import partial
-import threading
 
 def apply_gaussian_blur_chunk(image_chunk, sigma):
     """Apply Gaussian blur to a single chunk"""
