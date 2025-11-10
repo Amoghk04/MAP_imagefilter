@@ -1,0 +1,106 @@
+================================================================================
+SOBEL FILTER: SERIAL vs PARALLEL PERFORMANCE REPORT
+================================================================================
+
+Test Configuration:
+  CPU Cores: 16
+  Number of Images: 3
+  Filter Type: Sobel Edge Detection
+
+================================================================================
+DETAILED RESULTS BY IMAGE
+================================================================================
+
+Image: Lenna
+  Path: ../images/lenna.png
+  Dimensions: 512x515
+  Total Pixels: 263,680
+
+  Serial Processing Time:   3.473836 seconds
+  Parallel Processing Time: 1.070071 seconds
+  Time Saved:               2.403765 seconds
+
+  Speedup:      3.2464x
+  Efficiency:   20.29%
+  Throughput (Serial):   0.08 Megapixels/sec
+  Throughput (Parallel): 0.25 Megapixels/sec
+
+  Accuracy:
+    Max Magnitude Difference: 0.000000
+    Mean Magnitude Difference: 0.000000
+    Max Gx Difference: 0.000000
+    Max Gy Difference: 0.000000
+
+--------------------------------------------------------------------------------
+
+Image: Glass Ball
+  Path: ../images/glass_ball.jpg
+  Dimensions: 4077x3203
+  Total Pixels: 13,058,631
+
+  Serial Processing Time:   163.932280 seconds
+  Parallel Processing Time: 30.049601 seconds
+  Time Saved:               133.882679 seconds
+
+  Speedup:      5.4554x
+  Efficiency:   34.10%
+  Throughput (Serial):   0.08 Megapixels/sec
+  Throughput (Parallel): 0.43 Megapixels/sec
+
+  Accuracy:
+    Max Magnitude Difference: 0.000000
+    Mean Magnitude Difference: 0.000000
+    Max Gx Difference: 0.000000
+    Max Gy Difference: 0.000000
+
+--------------------------------------------------------------------------------
+
+Image: Banana
+  Path: ../images/banana.jpg
+  Dimensions: 2791x3907
+  Total Pixels: 10,904,437
+
+  Serial Processing Time:   134.004036 seconds
+  Parallel Processing Time: 24.704890 seconds
+  Time Saved:               109.299147 seconds
+
+  Speedup:      5.4242x
+  Efficiency:   33.90%
+  Throughput (Serial):   0.08 Megapixels/sec
+  Throughput (Parallel): 0.44 Megapixels/sec
+
+  Accuracy:
+    Max Magnitude Difference: 0.000000
+    Mean Magnitude Difference: 0.000000
+    Max Gx Difference: 0.000000
+    Max Gy Difference: 0.000000
+
+--------------------------------------------------------------------------------
+
+================================================================================
+SUMMARY STATISTICS
+================================================================================
+
+Average Performance:
+  Serial Time:   100.470051 seconds
+  Parallel Time: 18.608187 seconds
+  Speedup:       4.7086x
+  Efficiency:    29.43%
+
+Total Processing Time:
+  Serial:   301.410153 seconds
+  Parallel: 55.824562 seconds
+  Speedup:  5.3992x
+  Time Saved: 245.585591 seconds
+
+Best Performance:
+  Image: Glass Ball
+  Speedup: 5.4554x
+
+Key Findings:
+  ✓ Parallel processing provides 4.71x average speedup
+  ✓ Overall efficiency of 29.4% on 16 cores
+  ✓ Significant performance improvement for edge detection
+  • Average magnitude difference: 0.000000 (excellent accuracy)
+
+================================================================================

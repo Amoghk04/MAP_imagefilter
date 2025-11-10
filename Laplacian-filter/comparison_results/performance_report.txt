@@ -1,0 +1,98 @@
+================================================================================
+LAPLACIAN FILTER: SERIAL vs PARALLEL PERFORMANCE REPORT
+================================================================================
+
+Test Configuration:
+  CPU Cores: 16
+  Number of Images: 3
+
+================================================================================
+DETAILED RESULTS BY IMAGE
+================================================================================
+
+Image: Lenna
+  Path: ../images/lenna.png
+  Dimensions: 512x515
+  Total Pixels: 263,680
+
+  Serial Processing Time:   0.432271 seconds
+  Parallel Processing Time: 0.197680 seconds
+  Time Saved:               0.234591 seconds
+
+  Speedup:      2.1867x
+  Efficiency:   13.67%
+  Throughput (Serial):   0.61 Megapixels/sec
+  Throughput (Parallel): 1.33 Megapixels/sec
+
+  Accuracy:
+    Max Pixel Difference:  0.000000
+    Mean Pixel Difference: 0.000000
+
+--------------------------------------------------------------------------------
+
+Image: Glass Ball
+  Path: ../images/glass_ball.jpg
+  Dimensions: 4077x3203
+  Total Pixels: 13,058,631
+
+  Serial Processing Time:   19.777161 seconds
+  Parallel Processing Time: 3.656945 seconds
+  Time Saved:               16.120216 seconds
+
+  Speedup:      5.4081x
+  Efficiency:   33.80%
+  Throughput (Serial):   0.66 Megapixels/sec
+  Throughput (Parallel): 3.57 Megapixels/sec
+
+  Accuracy:
+    Max Pixel Difference:  0.000000
+    Mean Pixel Difference: 0.000000
+
+--------------------------------------------------------------------------------
+
+Image: Banana
+  Path: ../images/banana.jpg
+  Dimensions: 2791x3907
+  Total Pixels: 10,904,437
+
+  Serial Processing Time:   16.498515 seconds
+  Parallel Processing Time: 3.128735 seconds
+  Time Saved:               13.369781 seconds
+
+  Speedup:      5.2732x
+  Efficiency:   32.96%
+  Throughput (Serial):   0.66 Megapixels/sec
+  Throughput (Parallel): 3.49 Megapixels/sec
+
+  Accuracy:
+    Max Pixel Difference:  0.000000
+    Mean Pixel Difference: 0.000000
+
+--------------------------------------------------------------------------------
+
+================================================================================
+SUMMARY STATISTICS
+================================================================================
+
+Average Performance:
+  Serial Time:   12.235982 seconds
+  Parallel Time: 2.327787 seconds
+  Speedup:       4.2894x
+  Efficiency:    26.81%
+
+Total Processing Time:
+  Serial:   36.707947 seconds
+  Parallel: 6.983360 seconds
+  Speedup:  5.2565x
+  Time Saved: 29.724588 seconds
+
+Best Performance:
+  Image: Glass Ball
+  Speedup: 5.4081x
+
+Key Findings:
+  ✓ Parallel processing provides 4.29x average speedup
+  ✓ Overall efficiency of 26.8% on 16 cores
+  • Average pixel difference: 0.000000 (excellent accuracy)
+
+================================================================================

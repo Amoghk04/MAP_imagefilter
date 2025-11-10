@@ -1,0 +1,100 @@
+================================================================================
+LAPLACIAN FILTER SCALABILITY REPORT
+================================================================================
+
+System Configuration:
+  CPU Cores: 16
+  Number of Test Images: 3
+  Iterations per Test: 3
+
+================================================================================
+DETAILED RESULTS
+================================================================================
+
+Image: Lenna (512x512)
+  Dimensions: 512x515
+  Pixels: 263,680 (0.26 MP)
+
+  Serial Processing:
+    Average Time: 0.440972 seconds
+    Std Deviation: 0.005466 seconds
+    Throughput: 0.60 MP/sec
+    Individual Times: ['0.441048', '0.434240', '0.447627']
+
+  Parallel Processing:
+    Average Time: 0.192000 seconds
+    Std Deviation: 0.004149 seconds
+    Throughput: 1.37 MP/sec
+    Individual Times: ['0.197560', '0.187598', '0.190841']
+
+  Performance Metrics:
+    Speedup: 2.2967x
+    Efficiency: 14.35%
+    Time Saved: 0.248972 seconds
+    Improvement: 56.46%
+
+--------------------------------------------------------------------------------
+
+Image: Glass Ball
+  Dimensions: 4077x3203
+  Pixels: 13,058,631 (13.06 MP)
+
+  Serial Processing:
+    Average Time: 21.091367 seconds
+    Std Deviation: 0.273323 seconds
+    Throughput: 0.62 MP/sec
+    Individual Times: ['21.393811', '21.148599', '20.731689']
+
+  Parallel Processing:
+    Average Time: 3.840947 seconds
+    Std Deviation: 0.035855 seconds
+    Throughput: 3.40 MP/sec
+    Individual Times: ['3.794293', '3.847070', '3.881478']
+
+  Performance Metrics:
+    Speedup: 5.4912x
+    Efficiency: 34.32%
+    Time Saved: 17.250420 seconds
+    Improvement: 81.79%
+
+--------------------------------------------------------------------------------
+
+Image: Banana
+  Dimensions: 2791x3907
+  Pixels: 10,904,437 (10.90 MP)
+
+  Serial Processing:
+    Average Time: 17.551724 seconds
+    Std Deviation: 0.175132 seconds
+    Throughput: 0.62 MP/sec
+    Individual Times: ['17.537794', '17.772841', '17.344537']
+
+  Parallel Processing:
+    Average Time: 3.263382 seconds
+    Std Deviation: 0.079477 seconds
+    Throughput: 3.34 MP/sec
+    Individual Times: ['3.374101', '3.224783', '3.191262']
+
+  Performance Metrics:
+    Speedup: 5.3784x
+    Efficiency: 33.61%
+    Time Saved: 14.288342 seconds
+    Improvement: 81.41%
+
+--------------------------------------------------------------------------------
+
+================================================================================
+SUMMARY STATISTICS
+================================================================================
+
+Overall Performance:
+  Average Speedup: 4.3888x
+  Average Efficiency: 27.43%
+  Best Speedup: 5.4912x (Glass Ball)
+
+Conclusions:
+  ✓ Parallel implementation shows significant performance improvement
+  ✓ Average speedup of 4.39x justifies parallel approach
+  ~ Moderate parallel efficiency (27.4%) - room for optimization
+
+================================================================================

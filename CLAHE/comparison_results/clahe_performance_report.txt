@@ -1,0 +1,117 @@
+================================================================================
+CLAHE FILTER: SERIAL vs PARALLEL PERFORMANCE REPORT
+================================================================================
+
+Test Configuration:
+  CPU Cores: 16
+  Number of Images: 3
+  Filter Type: CLAHE (Contrast Limited Adaptive Histogram Equalization)
+  Tile Size: 8x8
+  Clip Limit: 2.0
+
+================================================================================
+DETAILED RESULTS BY IMAGE
+================================================================================
+
+Image: Lenna
+  Path: ../images/lenna.png
+  Dimensions: 512x515
+  Total Pixels: 263,680
+
+  Serial Processing Time:   5.960359 seconds
+  Parallel Processing Time: 1.096372 seconds
+  Time Saved:               4.863987 seconds
+
+  Speedup:      5.4364x
+  Efficiency:   33.98%
+  Throughput (Serial):   0.04 Megapixels/sec
+  Throughput (Parallel): 0.24 Megapixels/sec
+
+  Accuracy:
+    Max Difference: 0.000000
+    Mean Difference: 0.000000
+
+  Contrast Enhancement:
+    Original Std Dev: 53.87
+    Enhanced Std Dev: 39.05
+    Improvement: -27.5%
+
+--------------------------------------------------------------------------------
+
+Image: Glass Ball
+  Path: ../images/glass_ball.jpg
+  Dimensions: 4077x3203
+  Total Pixels: 13,058,631
+
+  Serial Processing Time:   274.286917 seconds
+  Parallel Processing Time: 64.226146 seconds
+  Time Saved:               210.060772 seconds
+
+  Speedup:      4.2706x
+  Efficiency:   26.69%
+  Throughput (Serial):   0.05 Megapixels/sec
+  Throughput (Parallel): 0.20 Megapixels/sec
+
+  Accuracy:
+    Max Difference: 0.000000
+    Mean Difference: 0.000000
+
+  Contrast Enhancement:
+    Original Std Dev: 55.33
+    Enhanced Std Dev: 114.11
+    Improvement: 106.2%
+
+--------------------------------------------------------------------------------
+
+Image: Banana
+  Path: ../images/banana.jpg
+  Dimensions: 2791x3907
+  Total Pixels: 10,904,437
+
+  Serial Processing Time:   221.831706 seconds
+  Parallel Processing Time: 52.504636 seconds
+  Time Saved:               169.327070 seconds
+
+  Speedup:      4.2250x
+  Efficiency:   26.41%
+  Throughput (Serial):   0.05 Megapixels/sec
+  Throughput (Parallel): 0.21 Megapixels/sec
+
+  Accuracy:
+    Max Difference: 0.000000
+    Mean Difference: 0.000000
+
+  Contrast Enhancement:
+    Original Std Dev: 11.38
+    Enhanced Std Dev: 2.65
+    Improvement: -76.7%
+
+--------------------------------------------------------------------------------
+
+================================================================================
+SUMMARY STATISTICS
+================================================================================
+
+Average Performance:
+  Serial Time:   167.359661 seconds
+  Parallel Time: 39.275718 seconds
+  Speedup:       4.6440x
+  Efficiency:    29.03%
+
+Total Processing Time:
+  Serial:   502.078983 seconds
+  Parallel: 117.827154 seconds
+  Speedup:  4.2611x
+  Time Saved: 384.251829 seconds
+
+Best Performance:
+  Image: Lenna
+  Speedup: 5.4364x
+
+Key Findings:
+  ✓ Parallel processing provides 4.64x average speedup
+  ✓ Overall efficiency of 29.0% on 16 cores
+  ✓ Significant performance improvement for CLAHE enhancement
+  • Average pixel difference: 0.000000 (excellent accuracy)
+
+================================================================================

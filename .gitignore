@@ -35,9 +35,3 @@ ENV/
 # OS files
 .DS_Store
 Thumbs.db
-
-# Result directories (optional - uncomment if you want to exclude results)
-*/serial_results/
-*/parallel_results/
-*/scalability_results/
-*/comparison_results/
