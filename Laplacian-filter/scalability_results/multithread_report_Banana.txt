@@ -1,0 +1,44 @@
+================================================================================
+LAPLACIAN FILTER: MULTI-THREAD SCALABILITY ANALYSIS
+Image: Banana
+================================================================================
+
+Image Path: ../images/banana.jpg
+CPU Cores: 16
+Threads Tested: [2, 4, 8, 16, 24, 32]
+Runs per Config: 3
+
+================================================================================
+RESULTS
+================================================================================
+
+Threads    Time (s)        Std Dev         Speedup      Efficiency  
+--------------------------------------------------------------------------------
+2          10.726611       0.362344        1.00         50.00       
+4          7.719209        1.272345        1.39         34.74       
+8          6.504408        0.514277        1.65         20.61       
+16         6.879526        0.723302        1.56         9.75        
+24         8.787314        0.748923        1.22         5.09        
+32         7.673440        0.104685        1.40         4.37        
+
+================================================================================
+ANALYSIS
+================================================================================
+
+OPTIMAL: 8 threads
+  Time: 6.504408s
+  Speedup: 1.6491x
+  Efficiency: 20.61%
+
+⚠ CONTEXT SWITCHING DEGRADATION DETECTED:
+  Starts at: 16 threads
+  Previous: 1.6491x (8 threads)
+  Current: 1.5592x
+  Loss: 0.0899x
+
+  EXPLANATION:
+    Context switching overhead occurs when too many threads compete
+    for CPU resources. The OS spends more time switching between
+    threads than actually processing, causing performance to degrade.
+
+================================================================================
